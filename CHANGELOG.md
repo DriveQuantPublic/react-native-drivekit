@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.2.0](https://github.com/DriveQuantPublic/react-native-drivekit/compare/v5.1.0...v5.2.0) (2026-12-10)
+
+
+### Features
+
+* upgrade iOS and Android DriveKit modules to 4.2.0 ([1273ca9](https://github.com/DriveQuantPublic/react-native-drivekit/commit/1273ca98edc85fb9e1ebaf3bc37a3eae617d55a9))
+
+
+
+
+
 # [5.1.0](https://github.com/DriveQuantPublic/react-native-drivekit/compare/v5.0.0...v5.1.0) (2026-11-25)
 
 
