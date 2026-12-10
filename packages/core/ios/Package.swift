@@ -17,12 +17,12 @@ let package = Package(
     name: "RNDriveKitCore",
     platforms: [.iOS(.v15)],
     products: [
-        .library(name: "RNDriveKitCore", targets: ["RNDriveKitCoreObjC"]),
+        .library(name: "RNDriveKitCore", targets: ["RNDriveKitCoreObjC"])
     ],
     dependencies: [
         .package(name: "ReactNative", path: "../../../../xcframeworks"),
         .package(name: "React-GeneratedCode", path: "../../../ios"),
-        .package(url: "https://github.com/DriveQuantPublic/drivekit-sdk-spm.git", exact: "4.1.0"),
+        .package(url: "https://github.com/DriveQuantPublic/drivekit-sdk-spm.git", exact: "4.2.0"),
     ],
     targets: [
         // Swift and Objective-C++ can't share a target, so the Swift wrapper
@@ -48,7 +48,7 @@ let package = Package(
             dependencies: [.target(name: "RNDriveKitCoreSwift")] + reactDependencies,
             path: ".",
             sources: [
-                "RNDriveKitCore.mm",
+                "RNDriveKitCore.mm"
             ],
             // Not named after a header, so SPM doesn't pick an umbrella header in
             // this folder. Nothing imports this module; it's registered by class name.
